@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Animasi Fade */
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease-in-out;
+    }
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-blue-700 text-white py-8 shadow-lg">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between px-6">
+      <div class="flex items-center space-x-4">
+        <!-- FOTO PROFIL -->
+        <img src="profile.jpg" alt="Foto Profil" 
+             class="w-28 h-28 rounded-full border-4 border-white shadow-lg object-cover">
+        <div>
+          <h1 class="text-3xl font-bold">Rizqi Irfansyah</h1>
+          <p class="text-lg">Web Developer | Data Enthusiast | Designer</p>
+        </div>
+      </div>
+      <nav class="mt-4 md:mt-0">
+        <a href="#about" class="mx-3 hover:underline">Tentang Saya</a>
+        <a href="#projects" class="mx-3 hover:underline">Proyek</a>
+        <a href="#certificates" class="mx-3 hover:underline">Sertifikat</a>
+        <a href="#gallery" class="mx-3 hover:underline">Galeri</a>
+        <a href="#contact" class="mx-3 hover:underline">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-5xl mx-auto py-16 px-6 fade">
+    <h2 class="text-2xl font-bold mb-4 text-blue-700">Tentang Saya</h2>
+    <p class="text-lg leading-relaxed">
+      Halo! Saya seorang Developer yang suka membangun aplikasi web modern, 
+      mengolah data, dan mendesain antarmuka yang menarik. 
+      Portofolio ini menampilkan beberapa karya terbaik saya.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-white py-16 shadow-inner fade">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-2xl font-bold mb-8 text-blue-700">Proyek Saya</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-50 rounded-xl shadow-md p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Website Toko Online</h3>
+          <p>Membangun e-commerce sederhana menggunakan HTML, CSS, dan JavaScript.</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl shadow-md p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Dashboard Data</h3>
+          <p>Membuat visualisasi data interaktif dengan Python dan Chart.js.</p>
+        </div>
+        <div class="bg-gray-50 rounded-xl shadow-md p-6 hover:shadow-lg transition">
+          <h3 class="text-xl font-semibold mb-2">Desain Aplikasi Mobile</h3>
+          <p>Merancang UI/UX aplikasi mobile untuk manajemen keuangan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="max-w-5xl mx-auto py-16 px-6 fade">
+    <h2 class="text-2xl font-bold mb-8 text-blue-700">Sertifikat</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <img src="sertifikat1.jpg" alt="Sertifikat 1" class="rounded-lg shadow-md hover:scale-105 transition">
+      <img src="sertifikat2.jpg" alt="Sertifikat 2" class="rounded-lg shadow-md hover:scale-105 transition">
+      <img src="sertifikat3.jpg" alt="Sertifikat 3" class="rounded-lg shadow-md hover:scale-105 transition">
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="bg-white py-16 shadow-inner fade">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-2xl font-bold mb-8 text-blue-700">Galeri</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <img src="foto1.jpg" alt="Galeri 1" class="rounded-lg shadow-md hover:scale-105 transition">
+        <img src="foto2.jpg" alt="Galeri 2" class="rounded-lg shadow-md hover:scale-105 transition">
+        <img src="foto3.jpg" alt="Galeri 3" class="rounded-lg shadow-md hover:scale-105 transition">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-5xl mx-auto py-16 px-6 fade">
+    <h2 class="text-2xl font-bold mb-4 text-blue-700">Kontak</h2>
+    <p class="mb-2">📧 Email: <a href="mailto:rizqi@example.com" class="text-blue-600 hover:underline">rizqi@example.com</a></p>
+    <p class="mb-2">💼 LinkedIn: <a href="#" class="text-blue-600 hover:underline">linkedin.com/in/rizqi</a></p>
+    <p class="mb-4">🐙 GitHub: <a href="#" class="text-blue-600 hover:underline">github.com/rizqi</a></p>
+    <button onclick="alert('Terima kasih sudah menghubungi saya!')" 
+            class="bg-blue-600 text-white px-5 py-2 rounded-lg shadow-md hover:bg-blue-700 transition">
+      Kirim Pesan
+    </button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-700 text-white text-center py-6 mt-10">
+    <p>&copy; 2025 Rizqi Irfansyah. All rights reserved.</p>
+  </footer>
+
+  <!-- SCRIPT ANIMASI -->
+  <script>
+    const faders = document.querySelectorAll('.fade');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        } else {
+          entry.target.classList.remove('show'); // biar ada efek fade-out
+        }
+      });
+    }, { threshold: 0.2 });
+
+    faders.forEach(fade => observer.observe(fade));
+  </script>
+
+</body>
+</html>
